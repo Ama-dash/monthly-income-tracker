@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Money Tracker</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+<h2>Money Tracker</h2>
+
+<input id="user" placeholder="Username">
+<input id="pass" type="password" placeholder="Password">
+<button onclick="register()">Register</button>
+<button onclick="login()">Login</button>
+
+<hr>
+
+<input id="month" placeholder="Month (YYYY-MM)">
+<input id="amount" type="number" placeholder="Amount">
+<button onclick="add('income')">Add Income</button>
+<button onclick="add('expense')">Add Expense</button>
+
+<h3 id="result"></h3>
+<canvas id="chart"></canvas>
+
+<script src="script.js"></script>
+</body>
+</html>
